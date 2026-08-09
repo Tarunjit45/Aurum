@@ -1,20 +1,72 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🚀 Aurum
 
-# Run and deploy your AI Studio app
+![Language](https://img.shields.io/badge/Language-TypeScript-blue?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/Production-Active-success?style=for-the-badge)
 
-This contains everything you need to run your app locally.
+## 📌 Overview
 
-View your app in AI Studio: https://ai.studio/apps/ab5d0a9d-7c0e-4917-be35-5198b0e13e40
+website for Resturant 
 
-## Run Locally
+## ✨ Key Features & Architecture
 
-**Prerequisites:**  Node.js
+- **High-Performance Architecture:** Engineered using modern `TypeScript` best practices.
+- **Modular & Scalable Design:** Structured code organization for easy maintenance and deployment.
+- **Modern UI/UX:** Clean, responsive glassmorphic interfaces designed for high user engagement.
 
+## 🛠️ Tech Stack & Technologies
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Primary Language:** `TypeScript`
+- **Frameworks & Libraries:** React 18, Tailwind CSS, TypeScript, Vite
+- **Deployment Target:** Vercel Edge / Cloud Infrastructure
+
+## 📁 Project Directory Structure
+
+```text
+Aurum/
+├── .env.example
+├── .gitignore
+├── README.md
+├── index.html
+├── metadata.json
+├── package.json
+├── src
+├── src/App.tsx
+├── src/components
+├── src/components/Footer.tsx
+├── src/components/Gallery.tsx
+├── src/components/Hero.tsx
+├── src/components/Menu.tsx
+├── src/components/Navbar.tsx
+├── src/components/Reservation.tsx
+└── ... [additional source files]
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18.0.0 or higher)
+- npm or yarn
+
+### Installation & Local Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Tarunjit45/Aurum.git
+   cd Aurum
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start development server:**
+   ```bash
+   npm run dev
+   ```
+
+## 📜 License & Author
+
+Engineered with ❤️ by **[Tarunjit Biswas](https://github.com/Tarunjit45)**.  
+Released under the **MIT License**.
